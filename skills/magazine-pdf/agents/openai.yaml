@@ -1,0 +1,4 @@
+interface:
+  display_name: "Magazine PDF"
+  short_description: "Turn research into polished magazine-style PDFs"
+  default_prompt: "Use $magazine-pdf to turn my material into a polished, illustrated editorial PDF."
